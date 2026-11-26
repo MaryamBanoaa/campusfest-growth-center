@@ -1,0 +1,1209 @@
+{
+ "sensitivity": [
+  {
+   "id": "colleges",
+   "label": "Only 40 colleges sign (plan 60)",
+   "attendees": 8665,
+   "delta": -1343
+  },
+  {
+   "id": "ambassador_yield",
+   "label": "Ambassadors bring 12 registrations each (plan 20)",
+   "attendees": 8720,
+   "delta": -1288
+  },
+  {
+   "id": "k",
+   "label": "Squad Pass fails: k stays at the 2025 level of 0.14",
+   "attendees": 9524,
+   "delta": -484
+  },
+  {
+   "id": "leaks",
+   "label": "No leak is recovered at all",
+   "attendees": 9608,
+   "delta": -400
+  },
+  {
+   "id": "show",
+   "label": "Every show rate is 10% worse than in 2025",
+   "attendees": 9048,
+   "delta": -960
+  }
+ ],
+ "floor": 6057,
+ "city": {
+  "name": "Bengaluru",
+  "colleges": 1148,
+  "nextDistricts": [
+   {
+    "name": "Jaipur",
+    "colleges": 742
+   },
+   {
+    "name": "Pune",
+    "colleges": 517
+   },
+   {
+    "name": "Hyderabad",
+    "colleges": 465
+   }
+  ],
+  "avgEnrolmentPerCollegeKarnataka": 433,
+  "estimatedStudents": 497084,
+  "largestLocalFestClaim": 40000,
+  "iitFlagshipClaims": "80,000 to 1.8 lakh"
+ },
+ "edition": {
+  "name": "CampusFest Bengaluru 2027",
+  "startDate": "2027-03-06",
+  "endDate": "2027-03-07",
+  "campaignStart": "2026-11-30",
+  "registrationCloses": "2027-03-05",
+  "examWindow": {
+   "start": "2027-01-04",
+   "end": "2027-02-20"
+  },
+  "soundCutoff": "22:00"
+ },
+ "final": {
+  "kpis": {
+   "as_of_date": "2025-04-20",
+   "target_version": "Attendee revised plan",
+   "identified_external_people": 3625,
+   "identified_via_campaigns": 3500,
+   "identified_external_people_goal": 3600,
+   "external_registrations": 2800,
+   "registration_goal": 3200,
+   "confirmed_registrations": 2500,
+   "pending_interested_registrations": 29,
+   "waitlisted_registrations": 88,
+   "cancelled_registrations": 183,
+   "verified_external_visitors": 2050,
+   "registered_visitors": 1925,
+   "walk_in_visitors": 125,
+   "unique_external_visitors_goal": 2200,
+   "marketing_spend_inr": 274000,
+   "marketing_budget_inr": 300000,
+   "phase": "post_event",
+   "active_registrations": 2617,
+   "budget_remaining_inr": 26000,
+   "budget_utilisation": 0.913333,
+   "identified_goal_attainment": 1.006944,
+   "registration_goal_attainment": 0.875,
+   "visitor_goal_attainment": 0.931818,
+   "plan_implied_show_rate": 0.6875,
+   "show_rate": 0.6875,
+   "confirmed_show_rate": 0.77,
+   "cost_per_registration_inr": 97.857143,
+   "cost_per_confirmed_inr": 109.6,
+   "blended_cost_per_visitor_inr": 133.658537,
+   "days_to_event": -8,
+   "campaign_days_elapsed": 87,
+   "campaign_days_total": 87,
+   "time_elapsed": 1
+  },
+  "campaigns": [
+   {
+    "id": "C01",
+    "name": "Campus Ambassadors",
+    "spend": 42000,
+    "regs": 520,
+    "confirmed": 480,
+    "att": 390,
+    "show": 0.75,
+    "cpa": 107.692308,
+    "cpr": 80.769231,
+    "share_spend": 0.153285,
+    "share_att": 0.202597,
+    "dl": 0.575
+   },
+   {
+    "id": "C02",
+    "name": "Paid Social",
+    "spend": 93000,
+    "regs": 680,
+    "confirmed": 580,
+    "att": 340,
+    "show": 0.5,
+    "cpa": 273.529412,
+    "cpr": 136.764706,
+    "share_spend": 0.339416,
+    "share_att": 0.176623,
+    "dl": 0.255882
+   },
+   {
+    "id": "C03",
+    "name": "Creator Partners",
+    "spend": 59000,
+    "regs": 350,
+    "confirmed": 290,
+    "att": 175,
+    "show": 0.5,
+    "cpa": 337.142857,
+    "cpr": 168.571429,
+    "share_spend": 0.215328,
+    "share_att": 0.090909,
+    "dl": 0.357143
+   },
+   {
+    "id": "C04",
+    "name": "College Partnerships",
+    "spend": 31000,
+    "regs": 450,
+    "confirmed": 420,
+    "att": 385,
+    "show": 0.855556,
+    "cpa": 80.519481,
+    "cpr": 68.888889,
+    "share_spend": 0.113139,
+    "share_att": 0.2,
+    "dl": 0.797778
+   },
+   {
+    "id": "C05",
+    "name": "Student Referrals",
+    "spend": 19000,
+    "regs": 350,
+    "confirmed": 320,
+    "att": 275,
+    "show": 0.785714,
+    "cpa": 69.090909,
+    "cpr": 54.285714,
+    "share_spend": 0.069343,
+    "share_att": 0.142857,
+    "dl": 0.671429
+   },
+   {
+    "id": "C06",
+    "name": "Organic Search",
+    "spend": 14000,
+    "regs": 250,
+    "confirmed": 225,
+    "att": 195,
+    "show": 0.78,
+    "cpa": 71.794872,
+    "cpr": 56,
+    "share_spend": 0.051095,
+    "share_att": 0.101299,
+    "dl": 0.752
+   },
+   {
+    "id": "C07",
+    "name": "Community Groups",
+    "spend": 16000,
+    "regs": 200,
+    "confirmed": 185,
+    "att": 165,
+    "show": 0.825,
+    "cpa": 96.969697,
+    "cpr": 80,
+    "share_spend": 0.058394,
+    "share_att": 0.085714,
+    "dl": 0.595
+   }
+  ],
+  "gap": {
+   "as_of_date": "2025-04-20",
+   "phase": "post_event",
+   "goal": 2200,
+   "actual": 2050,
+   "gap": 150,
+   "items": [
+    {
+     "key": "waitlist",
+     "label": "Waitlisted and never confirmed",
+     "people": 88,
+     "est_attendees": 67.76,
+     "basis": "88 people × observed confirmed → attended rate (77.0%)"
+    },
+    {
+     "key": "stale_interested",
+     "label": "Registered but unconfirmed for 5+ days",
+     "people": 29,
+     "est_attendees": 22.33,
+     "basis": "29 people × observed confirmed → attended rate (77.0%)"
+    },
+    {
+     "key": "denied",
+     "label": "Turned away at the gate (denied, never admitted)",
+     "people": 30,
+     "est_attendees": 30,
+     "basis": "They physically arrived; counted 1:1"
+    },
+    {
+     "key": "pending",
+     "label": "Scans left pending / unverified",
+     "people": 30,
+     "est_attendees": 30,
+     "basis": "They physically arrived; counted 1:1"
+    },
+    {
+     "key": "low_show",
+     "label": "No-shows in low-intent campaigns (Paid Social, Creator Partners)",
+     "people": 355,
+     "est_attendees": 232.65625,
+     "basis": "If their confirmed registrants had shown at the median campaign rate (85.9%)"
+    }
+   ],
+   "recoverable_total": 382.74625
+  },
+  "gate": {
+   "verified_admission_events": 3290,
+   "denied_events": 50,
+   "pending_unverified_events": 30,
+   "denied_only_people": 30,
+   "pending_only_people": 30,
+   "denied_then_admitted_people": 20,
+   "non_external_admitted_people": 40,
+   "both_days_visitors": 725,
+   "manual_only_visitors": 165,
+   "by_day": [
+    {
+     "day": "2025-04-12",
+     "verified_external_visitors": 1430,
+     "verified_admission_events": 1945
+    },
+    {
+     "day": "2025-04-13",
+     "verified_external_visitors": 1345,
+     "verified_admission_events": 1345
+    }
+   ],
+   "by_hour": [
+    {
+     "day": "2025-04-12",
+     "hour": "10",
+     "admissions": 159
+    },
+    {
+     "day": "2025-04-12",
+     "hour": "11",
+     "admissions": 251
+    },
+    {
+     "day": "2025-04-12",
+     "hour": "12",
+     "admissions": 182
+    },
+    {
+     "day": "2025-04-12",
+     "hour": "13",
+     "admissions": 162
+    },
+    {
+     "day": "2025-04-12",
+     "hour": "14",
+     "admissions": 165
+    },
+    {
+     "day": "2025-04-12",
+     "hour": "15",
+     "admissions": 172
+    },
+    {
+     "day": "2025-04-12",
+     "hour": "16",
+     "admissions": 180
+    },
+    {
+     "day": "2025-04-12",
+     "hour": "17",
+     "admissions": 159
+    },
+    {
+     "day": "2025-04-12",
+     "hour": "18",
+     "admissions": 400
+    },
+    {
+     "day": "2025-04-12",
+     "hour": "19",
+     "admissions": 75
+    },
+    {
+     "day": "2025-04-13",
+     "hour": "10",
+     "admissions": 173
+    },
+    {
+     "day": "2025-04-13",
+     "hour": "11",
+     "admissions": 205
+    },
+    {
+     "day": "2025-04-13",
+     "hour": "12",
+     "admissions": 154
+    },
+    {
+     "day": "2025-04-13",
+     "hour": "13",
+     "admissions": 176
+    },
+    {
+     "day": "2025-04-13",
+     "hour": "14",
+     "admissions": 153
+    },
+    {
+     "day": "2025-04-13",
+     "hour": "15",
+     "admissions": 154
+    },
+    {
+     "day": "2025-04-13",
+     "hour": "16",
+     "admissions": 154
+    },
+    {
+     "day": "2025-04-13",
+     "hour": "17",
+     "admissions": 176
+    }
+   ]
+  },
+  "backlog": {
+   "waitlisted": 88,
+   "oldest_waitlisted_since": "2025-01-31 14:00:00",
+   "oldest_waitlist_days": 79,
+   "pending_interested": 29,
+   "stale_interested": 29,
+   "stale_days": 5,
+   "form_abandoners": 275
+  }
+ },
+ "mar14": {
+  "kpis": {
+   "as_of_date": "2025-03-14",
+   "target_version": "Attendee launch plan",
+   "identified_external_people": 2329,
+   "identified_via_campaigns": 2329,
+   "identified_external_people_goal": 3200,
+   "external_registrations": 1506,
+   "registration_goal": 2800,
+   "confirmed_registrations": 1255,
+   "pending_interested_registrations": 97,
+   "waitlisted_registrations": 48,
+   "cancelled_registrations": 106,
+   "verified_external_visitors": 0,
+   "registered_visitors": 0,
+   "walk_in_visitors": 0,
+   "unique_external_visitors_goal": 1800,
+   "marketing_spend_inr": 189575,
+   "marketing_budget_inr": 240000,
+   "phase": "pre_event",
+   "active_registrations": 1400,
+   "budget_remaining_inr": 50425,
+   "budget_utilisation": 0.789896,
+   "identified_goal_attainment": 0.727813,
+   "registration_goal_attainment": 0.537857,
+   "visitor_goal_attainment": 0,
+   "plan_implied_show_rate": 0.642857,
+   "show_rate": null,
+   "confirmed_show_rate": null,
+   "cost_per_registration_inr": 125.879814,
+   "cost_per_confirmed_inr": 151.055777,
+   "blended_cost_per_visitor_inr": null,
+   "days_to_event": 29,
+   "campaign_days_elapsed": 58,
+   "campaign_days_total": 87,
+   "time_elapsed": 0.666667
+  },
+  "backlog": {
+   "waitlisted": 48,
+   "oldest_waitlisted_since": "2025-01-31 14:00:00",
+   "oldest_waitlist_days": 42,
+   "pending_interested": 97,
+   "stale_interested": 16,
+   "stale_days": 5,
+   "form_abandoners": 268
+  },
+  "portfolio_dl": 0.480744,
+  "portfolio_cancel": 0.070385,
+  "campaigns": [
+   {
+    "id": "C01",
+    "name": "Campus Ambassadors",
+    "spend": 30100,
+    "regs": 312,
+    "confirmed": 271,
+    "dl": 0.560897,
+    "cancel": 0.051282,
+    "cpc": 111.070111
+   },
+   {
+    "id": "C02",
+    "name": "Paid Social",
+    "spend": 67200,
+    "regs": 541,
+    "confirmed": 447,
+    "dl": 0.251386,
+    "cancel": 0.097967,
+    "cpc": 150.33557
+   },
+   {
+    "id": "C03",
+    "name": "Creator Partners",
+    "spend": 42700,
+    "regs": 174,
+    "confirmed": 133,
+    "dl": 0.425287,
+    "cancel": 0.086207,
+    "cpc": 321.052632
+   },
+   {
+    "id": "C04",
+    "name": "College Partnerships",
+    "spend": 17325,
+    "regs": 127,
+    "confirmed": 96,
+    "dl": 0.80315,
+    "cancel": 0.023622,
+    "cpc": 180.46875
+   },
+   {
+    "id": "C05",
+    "name": "Student Referrals",
+    "spend": 13650,
+    "regs": 94,
+    "confirmed": 84,
+    "dl": 0.595745,
+    "cancel": 0.053191,
+    "cpc": 162.5
+   },
+   {
+    "id": "C06",
+    "name": "Organic Search",
+    "spend": 9800,
+    "regs": 166,
+    "confirmed": 145,
+    "dl": 0.73494,
+    "cancel": 0.066265,
+    "cpc": 67.586207
+   },
+   {
+    "id": "C07",
+    "name": "Community Groups",
+    "spend": 8800,
+    "regs": 92,
+    "confirmed": 79,
+    "dl": 0.641304,
+    "cancel": 0.032609,
+    "cpc": 111.392405
+   }
+  ],
+  "verdicts": [
+   {
+    "id": "C02",
+    "verdict": "change",
+    "eff": 1.004791,
+    "flag": true
+   },
+   {
+    "id": "C03",
+    "verdict": "change",
+    "eff": 0.470502,
+    "flag": false
+   },
+   {
+    "id": "C06",
+    "verdict": "scale",
+    "eff": 2.235009,
+    "flag": false
+   },
+   {
+    "id": "C01",
+    "verdict": "scale",
+    "eff": 1.360004,
+    "flag": false
+   },
+   {
+    "id": "C07",
+    "verdict": "scale",
+    "eff": 1.356069,
+    "flag": false
+   },
+   {
+    "id": "C05",
+    "verdict": "hold",
+    "eff": 0.929574,
+    "flag": false
+   },
+   {
+    "id": "C04",
+    "verdict": "hold",
+    "eff": 0.837019,
+    "flag": false
+   }
+  ]
+ },
+ "nurture": [
+  {
+   "campaign_id": "C01",
+   "campaign_name": "Campus Ambassadors",
+   "emailed_people": 210,
+   "opened_people": 146,
+   "clicked_people": 63,
+   "opted_out_people": 18,
+   "emailed_then_registered": 130,
+   "open_rate": 0.695238,
+   "click_rate": 0.3,
+   "opt_out_rate": 0.085714
+  },
+  {
+   "campaign_id": "C02",
+   "campaign_name": "Paid Social",
+   "emailed_people": 450,
+   "opened_people": 324,
+   "clicked_people": 127,
+   "opted_out_people": 117,
+   "emailed_then_registered": 170,
+   "open_rate": 0.72,
+   "click_rate": 0.282222,
+   "opt_out_rate": 0.26
+  },
+  {
+   "campaign_id": "C03",
+   "campaign_name": "Creator Partners",
+   "emailed_people": 228,
+   "opened_people": 163,
+   "clicked_people": 64,
+   "opted_out_people": 43,
+   "emailed_then_registered": 88,
+   "open_rate": 0.714912,
+   "click_rate": 0.280702,
+   "opt_out_rate": 0.188596
+  },
+  {
+   "campaign_id": "C04",
+   "campaign_name": "College Partnerships",
+   "emailed_people": 162,
+   "opened_people": 113,
+   "clicked_people": 50,
+   "opted_out_people": 16,
+   "emailed_then_registered": 112,
+   "open_rate": 0.697531,
+   "click_rate": 0.308642,
+   "opt_out_rate": 0.098765
+  },
+  {
+   "campaign_id": "C05",
+   "campaign_name": "Student Referrals",
+   "emailed_people": 148,
+   "opened_people": 104,
+   "clicked_people": 45,
+   "opted_out_people": 14,
+   "emailed_then_registered": 88,
+   "open_rate": 0.702703,
+   "click_rate": 0.304054,
+   "opt_out_rate": 0.094595
+  },
+  {
+   "campaign_id": "C06",
+   "campaign_name": "Organic Search",
+   "emailed_people": 102,
+   "opened_people": 71,
+   "clicked_people": 30,
+   "opted_out_people": 11,
+   "emailed_then_registered": 62,
+   "open_rate": 0.696078,
+   "click_rate": 0.294118,
+   "opt_out_rate": 0.107843
+  },
+  {
+   "campaign_id": "C07",
+   "campaign_name": "Community Groups",
+   "emailed_people": 100,
+   "opened_people": 71,
+   "clicked_people": 30,
+   "opted_out_people": 10,
+   "emailed_then_registered": 50,
+   "open_rate": 0.71,
+   "click_rate": 0.3,
+   "opt_out_rate": 0.1
+  }
+ ],
+ "signals": [
+  {
+   "signal": "brochure_download",
+   "label": "Downloaded the programme",
+   "with_signal_registrations": 1499,
+   "with_signal_show_rate": 0.747165,
+   "without_signal_registrations": 1301,
+   "without_signal_show_rate": 0.618755,
+   "lift_pp": 12.840997
+  },
+  {
+   "signal": "event_question_submitted",
+   "label": "Asked a question (mostly about group participation)",
+   "with_signal_registrations": 189,
+   "with_signal_show_rate": 0.793651,
+   "without_signal_registrations": 2611,
+   "without_signal_show_rate": 0.679816,
+   "lift_pp": 11.383463
+  },
+  {
+   "signal": "nurture_email_opened",
+   "label": "Opened a nurture email",
+   "with_signal_registrations": 466,
+   "with_signal_show_rate": 0.688841,
+   "without_signal_registrations": 2334,
+   "without_signal_show_rate": 0.687232,
+   "lift_pp": 0.160898
+  },
+  {
+   "signal": "nurture_email_clicked",
+   "label": "Clicked a nurture email",
+   "with_signal_registrations": 233,
+   "with_signal_show_rate": 0.690987,
+   "without_signal_registrations": 2567,
+   "without_signal_show_rate": 0.687183,
+   "lift_pp": 0.380364
+  },
+  {
+   "signal": "opted_out",
+   "label": "Opted out of nurture",
+   "with_signal_registrations": 69,
+   "with_signal_show_rate": 0.695652,
+   "without_signal_registrations": 2731,
+   "without_signal_show_rate": 0.687294,
+   "lift_pp": 0.835814
+  }
+ ],
+ "backtest": [
+  {
+   "date": "2025-01-28",
+   "projected_registrations": 336,
+   "projected_visitors": 216,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-02-04",
+   "projected_registrations": 1080,
+   "projected_visitors": 694,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-02-11",
+   "projected_registrations": 1942,
+   "projected_visitors": 1248,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-02-18",
+   "projected_registrations": 2650,
+   "projected_visitors": 1704,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-02-25",
+   "projected_registrations": 2907,
+   "projected_visitors": 1869,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-03-04",
+   "projected_registrations": 2606,
+   "projected_visitors": 1675,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-03-11",
+   "projected_registrations": 2286,
+   "projected_visitors": 1470,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-03-18",
+   "projected_registrations": 2475,
+   "projected_visitors": 1702,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-03-25",
+   "projected_registrations": 2793,
+   "projected_visitors": 1920,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-04-01",
+   "projected_registrations": 2882,
+   "projected_visitors": 1981,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  },
+  {
+   "date": "2025-04-08",
+   "projected_registrations": 2870,
+   "projected_visitors": 1973,
+   "actual_registrations": 2800,
+   "actual_visitors": 2050
+  }
+ ],
+ "measured": {
+  "as_of_date": "2025-04-20",
+  "channels": {
+   "college_cup": {
+    "campaign_ids": [
+     "C04"
+    ],
+    "registrations": 450,
+    "attendees": 385,
+    "spend": 31000,
+    "show_rate": 0.855556,
+    "cost_per_registration": 68.888889,
+    "cost_per_attendee": 80.519481
+   },
+   "ambassadors": {
+    "campaign_ids": [
+     "C01"
+    ],
+    "registrations": 520,
+    "attendees": 390,
+    "spend": 42000,
+    "show_rate": 0.75,
+    "cost_per_registration": 80.769231,
+    "cost_per_attendee": 107.692308
+   },
+   "community": {
+    "campaign_ids": [
+     "C07"
+    ],
+    "registrations": 200,
+    "attendees": 165,
+    "spend": 16000,
+    "show_rate": 0.825,
+    "cost_per_registration": 80,
+    "cost_per_attendee": 96.969697
+   },
+   "organic": {
+    "campaign_ids": [
+     "C06"
+    ],
+    "registrations": 250,
+    "attendees": 195,
+    "spend": 14000,
+    "show_rate": 0.78,
+    "cost_per_registration": 56,
+    "cost_per_attendee": 71.794872
+   },
+   "paid_creator": {
+    "campaign_ids": [
+     "C02",
+     "C03"
+    ],
+    "registrations": 1030,
+    "attendees": 515,
+    "spend": 152000,
+    "show_rate": 0.5,
+    "cost_per_registration": 147.572816,
+    "cost_per_attendee": 295.145631
+   },
+   "squad_pass": {
+    "campaign_ids": [
+     "C05"
+    ],
+    "registrations": 350,
+    "attendees": 275,
+    "spend": 19000,
+    "show_rate": 0.785714,
+    "cost_per_registration": 54.285714,
+    "cost_per_attendee": 69.090909
+   }
+  },
+  "total_registrations": 2800,
+  "total_registered_attendees": 1925,
+  "total_visitors": 2050,
+  "total_spend": 274000,
+  "show_rate": 0.6875,
+  "walk_in_rate": 0.064935,
+  "referral_k": 0.142857,
+  "identified_to_registered": 0.8,
+  "registered_to_confirmed": 0.892857,
+  "unconfirmed_share": 0.041786,
+  "unconfirmed_leak_pp": 3.2175,
+  "gate_leak_pp": 2.142857,
+  "day1_share_of_visitors": 0.697561,
+  "both_days_share": 0.353659,
+  "peak_hour_share": 0.27972,
+  "blended_cost_per_visitor": 133.658537
+ },
+ "plan": {
+  "base": {
+   "rows": [
+    {
+     "id": "college_cup",
+     "name": "College Cup (club contingents)",
+     "driver": "60 partner colleges × 60 registrations",
+     "regs": 3600,
+     "show": 0.855556,
+     "att": 3080,
+     "cpr": 75.777778,
+     "cost": 272800,
+     "cpa": 88.571429,
+     "cut": 0
+    },
+    {
+     "id": "ambassadors",
+     "name": "Ambassador flywheel (paid per verified check-in)",
+     "driver": "160 ambassadors × 20 registrations",
+     "regs": 3200,
+     "show": 0.75,
+     "att": 2400,
+     "cpr": 88.846154,
+     "cost": 284307.692308,
+     "cpa": 118.461538,
+     "cut": 0
+    },
+    {
+     "id": "community",
+     "name": "Community groups (always-on)",
+     "driver": "40 communities × 25 registrations",
+     "regs": 1000,
+     "show": 0.825,
+     "att": 825,
+     "cpr": 88,
+     "cost": 88000,
+     "cpa": 106.666667,
+     "cut": 0
+    },
+    {
+     "id": "organic",
+     "name": "Organic and owned (always-on)",
+     "driver": "3× the 2025 volume of 250",
+     "regs": 750,
+     "show": 0.78,
+     "att": 585,
+     "cpr": 61.6,
+     "cost": 46200,
+     "cpa": 78.974359,
+     "cut": 0
+    },
+    {
+     "id": "paid_creator",
+     "name": "Paid and creator, retargeting only",
+     "driver": "1,200 registrations, capped by budget",
+     "regs": 1200,
+     "show": 0.5,
+     "att": 600,
+     "cpr": 162.330097,
+     "cost": 194796.116505,
+     "cpa": 324.660194,
+     "cut": 0
+    },
+    {
+     "id": "squad_pass",
+     "name": "Squad Pass (referral loop)",
+     "driver": "k = 0.20 × 9,750 other registrations",
+     "regs": 1950,
+     "show": 0.785714,
+     "att": 1532,
+     "cpr": 59.714286,
+     "cost": 116442.857143,
+     "cpa": 76.007087,
+     "cut": 0
+    }
+   ],
+   "reach": 208600,
+   "identified": 14625,
+   "registrations": 11700,
+   "confirmed": 10740,
+   "recovered": 376,
+   "mix": 0.771111,
+   "leak_pp": 3.216214,
+   "reminder_pp": 0,
+   "show": 0.803248,
+   "registered_attendees": 9398,
+   "walk_ins": 610,
+   "attendees": 10008,
+   "cost": 1082546.665955,
+   "variable": 1002546.665955,
+   "fixed": 80000,
+   "cpa": 108.168132,
+   "multiple": 4.881951,
+   "share": 0.020133,
+   "capacity": {
+    "day1_visitors": 6981.190244,
+    "footfall_day_visits": 13547.414634,
+    "peak_hour_admissions": 1952.780488,
+    "lanes_needed": 4,
+    "peak_concurrent": 4188.714146,
+    "venue_capacity": 12000,
+    "venue_ok": true
+   }
+  },
+  "stretch": {
+   "rows": [
+    {
+     "id": "college_cup",
+     "name": "College Cup (club contingents)",
+     "driver": "80 partner colleges × 60 registrations",
+     "regs": 4800,
+     "show": 0.855556,
+     "att": 4107,
+     "cpr": 75.777778,
+     "cost": 363733.333333,
+     "cpa": 88.56424,
+     "cut": 0
+    },
+    {
+     "id": "ambassadors",
+     "name": "Ambassador flywheel (paid per verified check-in)",
+     "driver": "200 ambassadors × 22 registrations",
+     "regs": 4400,
+     "show": 0.75,
+     "att": 3300,
+     "cpr": 88.846154,
+     "cost": 390923.076923,
+     "cpa": 118.461538,
+     "cut": 0
+    },
+    {
+     "id": "community",
+     "name": "Community groups (always-on)",
+     "driver": "50 communities × 25 registrations",
+     "regs": 1250,
+     "show": 0.825,
+     "att": 1031,
+     "cpr": 88,
+     "cost": 110000,
+     "cpa": 106.692532,
+     "cut": 0
+    },
+    {
+     "id": "organic",
+     "name": "Organic and owned (always-on)",
+     "driver": "4× the 2025 volume of 250",
+     "regs": 1000,
+     "show": 0.78,
+     "att": 780,
+     "cpr": 61.6,
+     "cost": 61600,
+     "cpa": 78.974359,
+     "cut": 0
+    },
+    {
+     "id": "paid_creator",
+     "name": "Paid and creator, retargeting only",
+     "driver": "1,200 registrations, capped by budget",
+     "regs": 1200,
+     "show": 0.5,
+     "att": 600,
+     "cpr": 162.330097,
+     "cost": 194796.116505,
+     "cpa": 324.660194,
+     "cut": 0
+    },
+    {
+     "id": "squad_pass",
+     "name": "Squad Pass (referral loop)",
+     "driver": "k = 0.35 × 12,650 other registrations",
+     "regs": 4428,
+     "show": 0.785714,
+     "att": 3479,
+     "cpr": 59.714286,
+     "cost": 264414.857143,
+     "cpa": 76.003121,
+     "cut": 0
+    }
+   ],
+   "reach": 259000,
+   "identified": 21348,
+   "registrations": 17078,
+   "confirmed": 15819,
+   "recovered": 903,
+   "mix": 0.778604,
+   "leak_pp": 4.288286,
+   "reminder_pp": 1,
+   "show": 0.831479,
+   "registered_attendees": 14200,
+   "walk_ins": 922,
+   "attendees": 15122,
+   "cost": 1485467.383904,
+   "variable": 1385467.383904,
+   "fixed": 100000,
+   "cpa": 98.232204,
+   "multiple": 7.376585,
+   "share": 0.030421,
+   "capacity": {
+    "day1_visitors": 10548.517073,
+    "footfall_day_visits": 20470.02439,
+    "peak_hour_admissions": 2950.634146,
+    "lanes_needed": 5,
+    "peak_concurrent": 6329.110244,
+    "venue_capacity": 12000,
+    "venue_ok": true
+   }
+  },
+  "capped6L": {
+   "rows": [
+    {
+     "id": "college_cup",
+     "name": "College Cup (club contingents)",
+     "driver": "60 partner colleges × 60 registrations",
+     "regs": 3600,
+     "show": 0.855556,
+     "att": 3080,
+     "cpr": 75.777778,
+     "cost": 272800,
+     "cpa": 88.571429,
+     "cut": 0
+    },
+    {
+     "id": "ambassadors",
+     "name": "Ambassador flywheel (paid per verified check-in)",
+     "driver": "24.4 ambassadors × 20 registrations",
+     "regs": 487,
+     "show": 0.75,
+     "att": 365,
+     "cpr": 88.846154,
+     "cost": 43268.076923,
+     "cpa": 118.542677,
+     "cut": 2713
+    },
+    {
+     "id": "community",
+     "name": "Community groups (always-on)",
+     "driver": "40 communities × 25 registrations",
+     "regs": 1000,
+     "show": 0.825,
+     "att": 825,
+     "cpr": 88,
+     "cost": 88000,
+     "cpa": 106.666667,
+     "cut": 0
+    },
+    {
+     "id": "organic",
+     "name": "Organic and owned (always-on)",
+     "driver": "3× the 2025 volume of 250",
+     "regs": 750,
+     "show": 0.78,
+     "att": 585,
+     "cpr": 61.6,
+     "cost": 46200,
+     "cpa": 78.974359,
+     "cut": 0
+    },
+    {
+     "id": "paid_creator",
+     "name": "Paid and creator, retargeting only",
+     "driver": "0 registrations, capped by budget",
+     "regs": 0,
+     "show": 0.5,
+     "att": 0,
+     "cpr": 162.330097,
+     "cost": 0,
+     "cpa": null,
+     "cut": 1200
+    },
+    {
+     "id": "squad_pass",
+     "name": "Squad Pass (referral loop)",
+     "driver": "k = 0.20 × 5,837 other registrations",
+     "regs": 1167,
+     "show": 0.785714,
+     "att": 917,
+     "cpr": 59.714286,
+     "cost": 69686.571429,
+     "cpa": 75.99408,
+     "cut": 0
+    }
+   ],
+   "reach": 180113.5,
+   "identified": 8755,
+   "registrations": 7004,
+   "confirmed": 6429,
+   "recovered": 225,
+   "mix": 0.824101,
+   "leak_pp": 3.216214,
+   "reminder_pp": 0,
+   "show": 0.856225,
+   "registered_attendees": 5997,
+   "walk_ins": 389,
+   "attendees": 6386,
+   "cost": 599954.648352,
+   "variable": 519954.648352,
+   "fixed": 80000,
+   "cpa": 93.948426,
+   "multiple": 3.115122,
+   "share": 0.012847,
+   "capacity": {
+    "day1_visitors": 4454.62439,
+    "footfall_day_visits": 8644.463415,
+    "peak_hour_admissions": 1246.04878,
+    "lanes_needed": 3,
+    "peak_concurrent": 2672.774634,
+    "venue_capacity": 12000,
+    "venue_ok": true
+   }
+  }
+ },
+ "bets": [
+  {
+   "id": "B1",
+   "name": "College Cup",
+   "base": 2695,
+   "stretch": 3722,
+   "budget": 273000,
+   "pw": 16,
+   "conf": 0.75,
+   "score": 394.005848,
+   "score_stretch": 544.152047
+  },
+  {
+   "id": "B2",
+   "name": "Squad Pass",
+   "base": 1257,
+   "stretch": 3204,
+   "budget": 116000,
+   "pw": 6,
+   "conf": 0.55,
+   "score": 335.606796,
+   "score_stretch": 855.436893
+  },
+  {
+   "id": "B3",
+   "name": "Show-Up Engine",
+   "base": 376,
+   "stretch": 903,
+   "budget": 80000,
+   "pw": 6,
+   "conf": 0.85,
+   "score": 188,
+   "score_stretch": 451.5
+  },
+  {
+   "id": "B4",
+   "name": "Ambassador Flywheel",
+   "base": 2010,
+   "stretch": 2910,
+   "budget": 284000,
+   "pw": 14,
+   "conf": 0.7,
+   "score": 284.817814,
+   "score_stretch": 412.348178
+  },
+  {
+   "id": "B5",
+   "name": "Paid + Creator Reach",
+   "base": 85,
+   "stretch": 85,
+   "budget": 195000,
+   "pw": 3,
+   "conf": 0.5,
+   "score": 17.708333,
+   "score_stretch": 17.708333
+  }
+ ]
+}
